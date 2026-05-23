@@ -1,0 +1,70 @@
+.weather {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+  }
+  
+  .current {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .current .icon {
+    font-size: 50px;
+    margin-right: 20px;
+  }
+  
+  .current .temperature {
+    font-size: 50px;
+    font-weight: bold;
+  }
+  
+  .forecast {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .forecastItem {
+    width: 100px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .forecastDay {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .forecastIcon img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 5px;
+  }
+  
+  .forecastTemp {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .forecastTempMax {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 5px;
+  }
+  
+  .forecastTempMin {
+    font-size: 18px;
+    font-weight: bold;
+    color: #999;
+  }
+  
